@@ -28,7 +28,7 @@ The current code base inherits from years of development and most of the algorit
 - fields names: must start with `f` and use next the camel case convention
 - constants: must start with `k` and use next the camel case convention
 
-**Recommendations**:
+### Recommendations
 - Expose class fields and methods only when necessary. The public section of a class should reflect it's services only and not it's internal implementation. The protected section should reflect behaviors shared at inheritance level only. And otherwise, make everything private as much as possible.
 - Don't use the *friend* attribute
 - Use and abuse of the `const` keyword whenever possible.
