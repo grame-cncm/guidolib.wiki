@@ -51,5 +51,6 @@ You need to have the [Qt SDK](http://qt-project.org//) installed to compile the 
 
 The Guido Qt applications are compiled from the main build/Makefile target and you can also run `make`from the environments/Qt folder.
 Note that since all the projects are `qmake` based, you can use QTCreator on all platforms to compile the applications.
+
 ----------------------------
 In case of trouble, contact me: <fober@grame.fr>
