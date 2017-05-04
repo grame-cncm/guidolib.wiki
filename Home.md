@@ -4,6 +4,6 @@ Welcome to the guidolib wiki!
 Content
 -------
 
-* [Building instructions](building)
-* [Contribution guidelines](contributing)
-* [Coding guidelines](guidelines)
+* [Building instructions](Building)
+* [Contribution guidelines](Contributing)
+* [Coding guidelines](Guidelines)
