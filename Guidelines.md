@@ -52,6 +52,7 @@ To validate a set of changes you must:
 4) check any difference that you get on output.
 
 **Note for Windows**
+
 Validation is based on the 64 bits version of the library and tools. To copy the tools at the appropriate location, you must run 
 
     > make win64
