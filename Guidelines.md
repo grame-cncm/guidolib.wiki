@@ -51,4 +51,10 @@ To validate a set of changes you must:
 (where x.x.x.x is your reference folder name, e.g. 1.6.4.0).
 4) check any difference that you get on output.
 
+**Note for Windows**
+Validation is based on the 64 bits version of the library and tools. To copy the tools at the appropriate location, you must run 
+
+    > make win64
+
+from the `validate` folder each time you make changes to the library or tools.
 
