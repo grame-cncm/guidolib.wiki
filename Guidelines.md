@@ -9,7 +9,7 @@ The transformation steps are the following:
 1) **AR to AR tranformations**: applies logical layout tranformations e.g. computes stems direction, beaming, barlines, etc.
 2) **AR to GR tranformations**: instantiates the AR representation in the graphic space: computes the elements graphic position, line spacing, line breaking, etc. 
 
-For more details about the architecture and algorithms, you should refer to [Kai Renz dissertation](https://github.com/grame-cncm/guidolib/blob/dev/doc/kai_renz_diss.pdf).
+For more details about the architecture and algorithms, you should refer to [Kai Renz dissertation](https://github.com/grame-cncm/guidolib/blob/dev/doc/papers/kai_renz_diss.pdf).
 
 The library source code is located in the src/engine folder. The `abstract` folder contains the code related to the AR representation, the `graphic` folder contains the code related to the GR representation.
 
