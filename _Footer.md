@@ -1,0 +1,1 @@
+![](https://github.com/grame-cncm/guidolib/blob/dev/misc/logo.png)
