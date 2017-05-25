@@ -1,4 +1,4 @@
-Welcome to the guidolib wiki!
+Welcome to the Guido project wiki!
 =============================
 
 Content
@@ -7,3 +7,5 @@ Content
 * [Building instructions](Building)
 * [Contribution guidelines](Contributing)
 * [Coding guidelines](Guidelines)
+
+-------------
