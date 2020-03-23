@@ -1,7 +1,7 @@
 Contribution guidelines
 -----------------------
 
-This document sets out the methods and practices for contributing to the Guido project.
+This document sets out the methods and practices for contributing to the Guido project. Information for developers is available from the [Guido](https://guido.grame.fr) web site.
 
 
 ### How to contribute
