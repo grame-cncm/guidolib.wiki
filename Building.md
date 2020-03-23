@@ -11,33 +11,15 @@ You should run `make` from the `build` folder. Your target platform is inferred 
 
 Run `make help` for more details and a description of all the possible targets.
 
-##### OPTIONS
-To embed Midi file export in the library, you should call `make` with `MIDIEXPORT='yes | no'`
-as argument.
-	
-##### Note about MIDI export:
-MIDI export requires *libmidisharelight*. 
-- For MacOS and Windows, the library is embedded in binary form in the src/midisharelight folder. Thus there is no additional step.
-- On linux, you must get the library [source code](https://sourceforge.net/p/midishare/code/ci/dev/tree/), compile and install.
-
 ##### Note for Android:
-The Android SDK and NDK must be installed and `ndk-build`must be available from your current PATH.
+The Android SDK and NDK must be installed and `ndk-build` must be available from your current PATH.
 - from the build folder: run `make android` 
-- from the platforms/android folder: run `make`or `make help` for details about the targets.
+- from the platforms/android folder: run `make` or `make help` for details about the targets.
 
 ##### Note for Linux platforms:
 You need to have libcairo2-dev installed to compile the GUIDOEngine.
 The procedure to compile is close to the usual 'configure' 'make' 'make install' steps. Actually, you can simply do the following:
     > cd /your_path_to_the_guidolib_project/build
-    > make
-    > sudo make install
-
-###### Supporting MIDI export on linux:
-You must get the midisharelight library [source code](https://sourceforge.net/p/midishare/code/ci/dev/tree/). Make sure you checkout the `dev` branch.
-You don't need to compile midishare but only the midisharelight library (only available from the 'dev' branch). It is located at the project root folder.
-midisharelight is cmake based:
-    > cd midisharelight/cmake
-    > cmake -G "Unix Makefiles"
     > make
     > sudo make install
 
