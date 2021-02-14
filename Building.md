@@ -14,7 +14,7 @@ Run `make help` for more details and a description of all the possible targets.
 #### Note for Android:
 The Android SDK and NDK must be installed and `ndk-build`must be available from your current PATH.
 - from the build folder: run `make android` 
-- from the platforms/android folder: run `make`or `make help` for details about the targets.
+- from the platforms/android folder: run `make` or `make help` for details about the targets.
 
 #### Note for Linux platforms:
 You need to have libcairo2-dev installed to compile the GUIDOEngine.
